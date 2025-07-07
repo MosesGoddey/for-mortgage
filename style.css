@@ -1,0 +1,67 @@
+/* *{
+  box-sizing: border-box;
+} */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.calculator-container {
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 2rem;
+  display: flex;
+  gap: 2rem;
+  border-radius: 10px;
+  max-width: 800px;
+  width: 100%;
+}
+ @media screen and (max-width: 768px) {
+  .calculator-container {
+    max-width: 400px;
+  }
+}
+
+.form-section,
+.results-section {
+  flex: 1;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 5px;
+  margin-bottom: 1rem;
+}
+
+.radio-group {
+  margin-bottom: 1rem;
+}
+
+button {
+  background-color: #fadb14;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.results-section {
+  background: #00203f;
+  color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+#monthly-repayment,
+#total-repayment {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}

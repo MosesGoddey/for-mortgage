@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <main class="calculator-container">
+    <section class="form-section">
+      <h2>Mortgage Calculator</h2>
+      <form id="mortgage-form">
+        <label>Mortgage Amount (£)
+          <input type="number" id="amount" required value="300000" />
+        </label>
+
+        <label>Mortgage Term (years)
+          <input type="number" id="term" required value="25" />
+        </label>
+
+        <label>Interest Rate (%)
+          <input type="number" id="rate" step="0.01" required value="5.25" />
+        </label>
+
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="type" value="repayment" checked /> Repayment
+          </label>
+          <label>
+            <input type="radio" name="type" value="interestOnly" /> Interest Only
+          </label>
+        </div>
+
+        <button type="submit">Calculate Repayments</button>
+      </form>
+    </section>
+
+    <section class="results-section">
+      <h3>Your results</h3>
+      <p>Your monthly repayments:</p>
+      <div id="monthly-repayment">£0.00</div>
+      <p>Total repayment over the term:</p>
+      <div id="total-repayment">£0.00</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
